@@ -44,15 +44,30 @@ _detect_plans_dir() {
 # Metadata Extraction
 # ============================================================
 
+_title_line_number() {
+    local file="$1"
+    local start=1
+    if [[ "$(sed -n '1p' "$file")" == "---" ]]; then
+        local end
+        end="$(awk '/^---$/{c++; if(c==2){print NR; exit}}' "$file")"
+        start=$((end + 1))
+    fi
+    awk -v start="$start" 'NR>=start && /^# /{print NR; exit}' "$file"
+}
+
 _extract_title() {
     local file="$1"
-    head -1 "$file" | sed 's/^# //'
+    local line_no
+    line_no="$(_title_line_number "$file")"
+    sed -n "${line_no}p" "$file" | sed 's/^# //'
 }
 
 _extract_field() {
     local file="$1"
     local field="$2"
-    head -15 "$file" | grep "^\*\*${field}\*\*:" | sed "s/^\*\*${field}\*\*: *//" | head -1
+    local title_line
+    title_line="$(_title_line_number "$file")"
+    sed -n "${title_line},$((title_line + 14))p" "$file" | grep "^\*\*${field}\*\*:" | sed "s/^\*\*${field}\*\*: *//" | head -1
 }
 
 _file_date() {
