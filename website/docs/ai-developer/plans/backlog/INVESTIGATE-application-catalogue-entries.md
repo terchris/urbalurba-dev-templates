@@ -1,10 +1,18 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: application-catalogue-entries
+status: backlog
+owner: dev-templates
+---
+
 # Investigate: Application catalogue entries in `template-registry.json`
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
 
-## Status: Backlog (cross-repo — TMP owns the generator, UIS is the consumer)
+*Status note:* (cross-repo — TMP owns the generator, UIS is the consumer)
 
 **Goal**: Let `template-registry.json` carry a third entry kind — an **application**: a multi-service
 thing (database + migrations, Dagster code location, per-app REST API) installed by

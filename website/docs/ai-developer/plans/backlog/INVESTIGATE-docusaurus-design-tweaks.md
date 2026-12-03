@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: docusaurus-design-tweaks
+status: backlog
+owner: dev-templates
+---
+
 # Investigate: Docusaurus Design Tweaks
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Collect and track design improvements for the Docusaurus site. Each tweak is independent and can be implemented separately.
 

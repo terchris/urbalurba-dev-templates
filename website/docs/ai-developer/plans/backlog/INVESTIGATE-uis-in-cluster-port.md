@@ -1,10 +1,18 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: uis-in-cluster-port
+status: backlog
+owner: dev-templates
+---
+
 # Investigate: Add `inClusterPort` to UIS `services.json`
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
 
-## Status: Backlog (cross-repo investigation — TMP consumer, UIS owner)
+*Status note:* (cross-repo investigation — TMP consumer, UIS owner)
 
 **Goal**: Determine how UIS should surface the in-cluster port for each service it manages (the upstream Helm chart's default service port), so downstream consumers like TMP's template-registry generator and documentation builders can render accurate "pod connects to `<service>.svc.cluster.local:<port>`" labels and instructions without hardcoding.
 

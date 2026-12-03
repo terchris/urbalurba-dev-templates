@@ -10,7 +10,7 @@ committed on purpose, so that a re-pointed tag cannot be blessed by an unrelated
 **Budget ~10-15 minutes.** The Docusaurus build is the long pole and is not skippable — it is the only
 stage that catches broken links.
 
-> Until phase 7 of [PLAN-application-catalogue.md](plans/backlog/PLAN-application-catalogue.md) lands,
+> Until phase 7 of [PLAN-application-catalogue.md](plans/active/PLAN-application-catalogue.md) lands,
 > step 4 is **hand work** and is the step most likely to be forgotten. A pin bump alone leaves the
 > page advertising the previous artifact's job list and row counts, silently.
 

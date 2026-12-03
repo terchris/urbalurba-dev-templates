@@ -1,10 +1,18 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: ci-and-deployment-targets
+status: blocked
+owner: dev-templates
+---
+
 # Investigate: CI + Deployment Targets as First-Class Template Metadata
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
 
-## Status: Schema decided — plan blocked on Red Cross (Track A) shipping first (2026-04-16)
+*Status note:* Schema decided — plan blocked on Red Cross (Track A) shipping first (2026-04-16)
 
 **Goal**: Make CI workflow + deployment target first-class fields in `template-info.yaml`, consumed by both documentation generators and actual deployment tooling, so that (a) the implicit `.github/workflows/` convention becomes explicit, (b) Azure and future deployment targets slot in without a schema rewrite, and (c) the template page renders a concrete "builds via X, deploys to Y" line instead of leaving the reader to guess.
 

@@ -112,7 +112,7 @@ So: **bumping an application is a reviewed change to `source.digest`.** The buil
 shape (allowlist, `sha256:` + 64 hex, tag not `latest`/`main`/`master`/`head`) entirely offline.
 
 Rationale and the full discussion: urb-agents #479, and
-[`PLAN-application-catalogue.md`](../website/docs/ai-developer/plans/backlog/PLAN-application-catalogue.md).
+[`PLAN-application-catalogue.md`](../website/docs/ai-developer/plans/active/PLAN-application-catalogue.md).
 
 ---
 

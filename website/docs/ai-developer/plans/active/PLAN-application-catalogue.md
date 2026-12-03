@@ -1,10 +1,20 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: application-catalogue
+status: active
+owner: dev-templates
+investigation: application-catalogue-entries
+started: 2026-12-03
+---
+
 # Plan: Application catalogue entries (`install_type: application`)
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
 
-## Status: Phases 1-5 DONE and verified end to end on a cluster. Phases 6 and 7 open; one confirmation owed by UIS
+*Status note:* Phases 1-5 DONE and verified end to end on a cluster. Phases 6 and 7 open; one confirmation owed by UIS
 
 **Goal**: Support a third entry kind in `template-registry.json` — an **application**, whose install
 definition is an OCI artifact published beside the application's own image rather than living in this
@@ -12,7 +22,7 @@ repository — so `uis template install atlas` works.
 
 **Last Updated**: 2026-09-09
 
-**Investigation**: [INVESTIGATE-application-catalogue-entries.md](INVESTIGATE-application-catalogue-entries.md)
+**Investigation**: [INVESTIGATE-application-catalogue-entries.md](../backlog/INVESTIGATE-application-catalogue-entries.md)
 — decisions, rejected options, and the security reasoning. Read it before implementing; this file is
 the task list.
 
